@@ -3519,6 +3519,10 @@
     path = ./templates/daily-2026-11-28;
     description = "daily-2026-11-28";
   };
+  r-daily-2026-11-29 = {
+    path = ./templates/daily-2026-11-29;
+    description = "daily-2026-11-29";
+  };
   r-default = {
     path = ./templates/default;
     description = "default";

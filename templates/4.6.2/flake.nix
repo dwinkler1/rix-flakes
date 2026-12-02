@@ -2,7 +2,7 @@
   description = "A Nix-flake-based R development environment";
   inputs = {
     nixpkgs = {
-      url = "https://github.com/rstats-on-nix/nixpkgs/archive/2026-11-23.tar.gz";
+      url = "https://github.com/rstats-on-nix/nixpkgs/archive/2026-11-30.tar.gz";
     };
     flake-utils.url = "github:numtide/flake-utils";
   };

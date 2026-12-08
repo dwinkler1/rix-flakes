@@ -507,6 +507,10 @@
     path = ./templates/2026-11-30;
     description = "2026-11-30";
   };
+  r-2026-12-07 = {
+    path = ./templates/2026-12-07;
+    description = "2026-12-07";
+  };
   r-3_5_3 = {
     path = ./templates/3.5.3;
     description = "3.5.3";

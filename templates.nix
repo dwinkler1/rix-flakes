@@ -3623,6 +3623,10 @@
     path = ./templates/daily-2026-12-22;
     description = "daily-2026-12-22";
   };
+  r-daily-2026-12-23 = {
+    path = ./templates/daily-2026-12-23;
+    description = "daily-2026-12-23";
+  };
   r-default = {
     path = ./templates/default;
     description = "default";
